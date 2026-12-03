@@ -34,9 +34,9 @@ except Exception as e:
 # Cargar Imágenes de Fondo (Actualizado con img1, img2, img3)
 try:
     imagenes = [
-        pygame.transform.scale(pygame.image.load("Media/img1.png"), (ANCHO, ALTO)),
-        pygame.transform.scale(pygame.image.load("Media/img2.png"), (ANCHO, ALTO)),
-        pygame.transform.scale(pygame.image.load("Media/img3.png"), (ANCHO, ALTO))
+    pygame.transform.scale(pygame.image.load("Media/img1.webp"), (ANCHO, ALTO)),
+    pygame.transform.scale(pygame.image.load("Media/img2.webp"), (ANCHO, ALTO)),
+    pygame.transform.scale(pygame.image.load("Media/img3.png"), (ANCHO, ALTO)),
     ]
     print("¡Imágenes cargadas correctamente!")
 except Exception as e:
